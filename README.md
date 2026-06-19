@@ -2,5 +2,5 @@
 test repository
 昨日の晩御飯はすき焼きでした
 てすと
-
-aa
+aaaaaa
+aaaaaaaa
